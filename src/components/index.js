@@ -1,29 +1,51 @@
-// Layout
-import Header from "./layout/Header.jsx";
-import Hero from "./layout/Hero.jsx";
-import Industries from "./layout/Industries.jsx";
-import Products from "./layout/Products.jsx";
+// shared layout
+import Header from './layout/Header';
+import Footer from './layout/Footer';
 
-// Sections
-import AnimatedCarousel from "./sections/AnimatedCarousel.jsx";
-import IndustryCard from "./sections/IndustryCard.jsx";
-import ProductFeatureBlock from "./sections/ProductFeatureBlock.jsx";
+// layout building blocks
+import IndustryCard from './layout/IndustryCard';
+import ProductFeatureBlock from './layout/ProductFeatureBlock';
+import BlogCarousel from './layout/BlogCarousel';
+import CoverflowCarousel from './layout/CoverflowCarousel';
+import TeamCarousel from './layout/TeamCarousel';
 
-// UI
-import Button from "./ui/Button.jsx";
+// page sections
+import AboutHero from './sections/AboutHero';
+import Blogs from './sections/Blogs';
+import ContactSection from './sections/ContactSection';
+import Hero from './sections/Hero';
+import Industries from './sections/Industries';
+import Products from './sections/Products';
+import TeamSection from './sections/TeamSection';
 
-export { 
-    // Layout
-    Header,    
-    Hero,
-    Industries,
-    Products,
+// ui
+import Button from './ui/Button';
+import Anchor from './ui/Anchor';
+import InputField from './ui/InputField';
 
-    // Sections
-    AnimatedCarousel,
-    IndustryCard,
-    ProductFeatureBlock,
+export {
+  // shared layout
+  Header,
+  Footer,
 
-    // UI
-    Button,
- };
+  // layout building blocks
+  IndustryCard,
+  ProductFeatureBlock,
+  BlogCarousel,
+  CoverflowCarousel,
+  TeamCarousel,
+
+  // page sections
+  AboutHero,
+  Blogs,
+  ContactSection,
+  Hero,
+  Industries,
+  Products,
+  TeamSection,
+
+  // ui
+  Button,
+  Anchor,
+  InputField,
+};

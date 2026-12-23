@@ -1,12 +1,12 @@
-import './App.css';
-import {Header} from './components';
+// import './App.css'
+import { Header } from "./components"
 
 function App() {
 
   return (
-      <div>
-        <Header />
-      </div>
+    <>
+      {/* <Header /> */}
+    </>
   )
 }
 

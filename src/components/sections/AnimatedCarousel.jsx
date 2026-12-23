@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
 import { Invoice } from "../../assets/index";
 import { Doc } from "../../assets/index";

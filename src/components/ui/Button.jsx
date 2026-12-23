@@ -1,18 +1,22 @@
-export default function Button({
-  children,
-  type = "button",
-  variant = "primary",
-  className = "",
-  ...props
+import React from 'react'
+
+function Button({
+    children,
+    type = "button",
+    variant = "primary",
+    className = "",
+    ...props
 }) {
   const base =
-    "inline-flex items-center justify-center transition duration-200 focus:outline-none";
+    "inline-flex items-center justify-center transition duration-200 focus:outline-none font-raleway text-white";
 
   const variants = {
     primary:
-      "px-[36px] py-[16px] rounded-[160px] bg-[var(--color-primary)] text-white text-[16px] font-radioCanada font-semibold",
+      "px-[30px] sm:px-[36px] py-[10px] sm:py-[16px] btn-primary text-[16px] rounded-[160px] border border-primary hover:text-primary hover:bg-white",
     secondary:
-      "px-[24px] py-[16px] rounded-[50px] btn-gradient text-white text-[20px] font-manrope font-bold",
+      "px-[24px] py-[16px] btn-gradient text-[16px] rounded-[160px]",
+    iconBtn:
+      "px-[7px] py-[7px] btn-primary text-[16px] rounded-[8px] border border-primary hover:text-primary hover:bg-white",
   };
 
   return (
@@ -25,3 +29,5 @@ export default function Button({
     </button>
   );
 }
+
+export default Button
