@@ -28,7 +28,7 @@ The website focuses on a clean layout, interactive visual elements, and responsi
 - Reusable React components.
 
 ## 🌐 Live Demo
-**Visit Website:** [Aadrila AI](https://landing-page-1-ankit.vercel.app/)
+**Visit Website:** [Aadrila AI](https://landing-page-900.vercel.app/)
 
 ## 📸 Screenshots
 ### Homepage
